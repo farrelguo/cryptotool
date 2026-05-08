@@ -35,8 +35,8 @@ ECC_TABLE = {
 
 # 阶 n 的比特长度
 N_BITS = 256
-# w = ⌊log2(n)/2⌋
-W = N_BITS // 2  # w = 128
+# w = ⌈(⌈log2(n)⌉)/2⌉ - 1 = 128 - 1 = 127
+W = 127
 
 
 def int_to_hex(val: int, length: int = 0) -> str:
